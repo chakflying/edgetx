@@ -118,51 +118,51 @@ static inline void check_struct()
 
 #if defined(PCBXLITES)
   CHKSIZE(RadioData, 871);
-  CHKSIZE(ModelData, 6265);
+  CHKSIZE(ModelData, 6291);
 #elif defined(PCBXLITE)
   CHKSIZE(RadioData, 869);
-  CHKSIZE(ModelData, 6265);
+  CHKSIZE(ModelData, 6291);
 #elif defined(RADIO_TPRO)
   CHKSIZE(RadioData, 869);
-  CHKSIZE(ModelData, 6290);
+  CHKSIZE(ModelData, 6316);
 #elif defined(RADIO_TPROV2) || defined(RADIO_BUMBLEBEE)
   CHKSIZE(RadioData, 869);
-  CHKSIZE(ModelData, 6290);
+  CHKSIZE(ModelData, 6316);
 #elif defined(RADIO_T14) || defined(RADIO_T12MAX)
   CHKSIZE(RadioData, 869);
-  CHKSIZE(ModelData, 6265);
+  CHKSIZE(ModelData, 6291);
 #elif defined(RADIO_FAMILY_T20)
   CHKSIZE(RadioData, 869);
-  CHKSIZE(ModelData, 6326);
+  CHKSIZE(ModelData, 6352);
 #elif defined(RADIO_BOXER)
   CHKSIZE(RadioData, 869);
-  CHKSIZE(ModelData, 6265);
+  CHKSIZE(ModelData, 6291);
 #elif defined(RADIO_MT12)
   CHKSIZE(RadioData, 869);
-  CHKSIZE(ModelData, 6265);
+  CHKSIZE(ModelData, 6291);
 #elif defined(PCBX7)
   CHKSIZE(RadioData, 869);
-  CHKSIZE(ModelData, 6265);
+  CHKSIZE(ModelData, 6291);
 #elif defined(PCBX9E)
   CHKSIZE(RadioData, 869);
-  CHKSIZE(ModelData, 6707);
+  CHKSIZE(ModelData, 6733);
 #elif defined(PCBX9D) || defined(PCBX9DP)
   CHKSIZE(RadioData, 869);
-  CHKSIZE(ModelData, 6706);
+  CHKSIZE(ModelData, 6732);
 #elif defined(PCBHORUS)
   #if defined(RADIO_T15)
     CHKSIZE(RadioData, 836);
-    CHKSIZE(ModelData, 15632);
+    CHKSIZE(ModelData, 15658);
   #elif defined(PCBX10)
     CHKSIZE(RadioData, 836);
-    CHKSIZE(ModelData, 15607);
+    CHKSIZE(ModelData, 15633);
   #else
     CHKSIZE(RadioData, 836);
-    CHKSIZE(ModelData, 15607);
+    CHKSIZE(ModelData, 15633);
   #endif
 #elif defined(PCBNV14)
   CHKSIZE(RadioData, 836);
-  CHKSIZE(ModelData, 15463);
+  CHKSIZE(ModelData, 15489);
 #endif
 
 #undef CHKSIZE
