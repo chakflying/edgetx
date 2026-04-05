@@ -75,7 +75,7 @@ enum USBJoystickSim
   USBJOYS_SIM_LAST SKIP = USBJOYS_SIM_THROTTLE
 };
 
-#define USBJ_BUTTON_SIZE 32
+#define USBJ_BUTTON_SIZE 64
 #define USBJ_MAX_JOYSTICK_CHANNELS 26
 
 #ifdef __cplusplus

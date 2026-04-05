@@ -633,8 +633,8 @@ PACK(struct USBJoystickChData {
   uint8_t mode:3 ENUM(USBJoystickCh);
   uint8_t inversion:1;
   uint8_t param:4;
-  uint8_t btn_num:5;
-  uint8_t switch_npos:3;
+  uint8_t btn_num;
+  uint8_t switch_npos;
 
 #if defined(USBJ_EX)
   NOBACKUP(

@@ -769,8 +769,8 @@ static const struct YamlNode struct_USBJoystickChData[] = {
   YAML_ENUM("mode", 3, enum_USBJoystickCh),
   YAML_UNSIGNED( "inversion", 1 ),
   YAML_UNSIGNED( "param", 4 ),
-  YAML_UNSIGNED( "btn_num", 5 ),
-  YAML_UNSIGNED( "switch_npos", 3 ),
+  YAML_UNSIGNED( "btn_num", 8 ),
+  YAML_UNSIGNED( "switch_npos", 8 ),
   YAML_END
 };
 static const struct YamlNode struct_ModelData[] = {
@@ -832,7 +832,7 @@ static const struct YamlNode struct_ModelData[] = {
   YAML_UNSIGNED( "usbJoystickExtMode", 1 ),
   YAML_ENUM("usbJoystickIfMode", 3, enum_USBJoystickIfMode),
   YAML_UNSIGNED( "usbJoystickCircularCut", 4 ),
-  YAML_ARRAY("usbJoystickCh", 16, 26, struct_USBJoystickChData, NULL),
+  YAML_ARRAY("usbJoystickCh", 24, 26, struct_USBJoystickChData, NULL),
   YAML_ENUM("radioGFDisabled", 2, enum_ModelOverridableEnable),
   YAML_ENUM("radioTrainerDisabled", 2, enum_ModelOverridableEnable),
   YAML_ENUM("modelHeliDisabled", 2, enum_ModelOverridableEnable),
